@@ -31,7 +31,7 @@ By manipulating time in sound and vision, might we ultimately be creating tools 
 
 [http://buzzo.com/collaborating-with-intelligent-machines-reimagining-the-camera/](http://buzzo.com/collaborating-with-intelligent-machines-reimagining-the-camera/)
 
-
+## References ##
 [1] Einsteins camera, how one renegade photographer is hacking the concept of time. matter,. https://medium.com/matter/einsteins-camera- 88aa8a185898.
 [2] Nam june paik studios. http://www.paikstudios.com/. [3] Samsung’s android-powered galaxy camera: the most
 connected camera? Digital Photography Review. http://www.dpreview.com/articles/7032735747/samsung- galaxy-camera.
