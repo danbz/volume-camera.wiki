@@ -1,10 +1,8 @@
-Welcome to the volume-camera wiki
+## Welcome to the volume-camera wiki ##
 
-details of development, links, sources and ideas will <probably> be included in here as the project progresses. 
+This sporadically contains details of development, links, sources and ideas will <probably> be included in here as the project progresses of building a multisensory depth-camera experiment.
 
-building a multisensory depth-camera experiment
-
-build in openFrameworks in C++ portions based upon openframeworks ofxKinect examples and meshRecorder example from weLoveCode.
+Built in [openFrameWorks](http://openframeworks.cc) in C++, portions based upon openFrameworks ofxKinect examples and meshRecorder example from weLoveCode/ [Pelayo Méndez](http://www.pelayomendez.com).
 
 designed around a vision of a volumetric stills camera/apparatus for street photography.
 (with a nod of the head to [Vilém Flusser](https://en.wikipedia.org/wiki/Vilém_Flusser))
