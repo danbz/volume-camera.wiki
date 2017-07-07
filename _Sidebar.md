@@ -1,8 +1,8 @@
-overview
-vision
-code
-data
-hardware
-interaction
-usage
-reference
+*overview
+*vision
+*code
+*data
+*hardware
+*interaction
+*usage
+*reference
