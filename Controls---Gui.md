@@ -1,0 +1,21 @@
+# GUI and Controls #
+
+## GUI ##
+backplane clipping: clip far elements of the depth mesh according to distance.
+background color: alter window background color (R,G,B sliders. Alpha slider currently non-functional
+gridsize: alter step size of live depth mesh. 1 shows mesh at default size, greaqter values increase steps between points (making mesh more coarse)
+blobsize: set rendered dot size when drawing point cloud
+
+## keyboard ##
+* g: show or hide GUI and help text
+* 1: render mesh as point cloud
+* 2: render mesh as triangle surfaces
+* 3: render mesh as simple wireframe
+* a: toggle painting mesh with RGB camera image
+* n: toggle calculation of mesh surface normals
+* i: toggle illumination of mesh from world light
+* l: load file or stop playback of recorded mesh
+* spacebar: toggle pause/playback of recorded mesh
+* < > step backward and forward through recorded mesh when paused
+
+
