@@ -14,7 +14,7 @@
 * a: toggle painting mesh with RGB camera image
 * n: toggle calculation of mesh surface normals
 * i: toggle illumination of mesh from world light
-* l: load file or stop playback of recorded mesh
+* l: launch file dialog, load folder of recorded mesh frames or stop playback of recorded mesh
 * spacebar: toggle pause/playback of recorded mesh
 * < > step backward and forward through recorded mesh when paused
 
