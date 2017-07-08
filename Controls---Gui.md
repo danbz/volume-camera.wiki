@@ -17,5 +17,6 @@
 * l: launch file dialog, load folder of recorded mesh frames or stop playback of recorded mesh
 * spacebar: toggle pause/playback of recorded mesh
 * < > step backward and forward through recorded mesh when paused
+* p: toggle between mesh view and 3 camera view (Depth greyscale, RGB and depth with CV edge detection)
 
 
