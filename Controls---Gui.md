@@ -1,10 +1,10 @@
 # GUI and Controls #
 
 ## GUI ##
-backplane clipping: clip far elements of the depth mesh according to distance.
-background color: alter window background color (R,G,B sliders. Alpha slider currently non-functional
-gridsize: alter step size of live depth mesh. 1 shows mesh at default size, greaqter values increase steps between points (making mesh more coarse)
-blobsize: set rendered dot size when drawing point cloud
+* backplane clipping: clip far elements of the depth mesh according to distance.
+* background color: alter window background color (R,G,B sliders. Alpha slider currently non-functional
+* gridsize: alter step size of live depth mesh. 1 shows mesh at default size, greaqter values increase steps between points (making mesh more coarse)
+* blobsize: set rendered dot size when drawing point cloud
 
 ## keyboard ##
 * g: show or hide GUI and help text
