@@ -22,5 +22,4 @@
 * p: toggle between mesh view and 3 camera view (Depth greyscale, RGB and depth with CV edge detection)
 * r: begin recording mesh (into new folder in 'data' folder, folder name is timestamped)
 * s: stop recording mesh
-
-
+* up / down: tilt kinect sensor mount
