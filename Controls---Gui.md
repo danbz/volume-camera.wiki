@@ -5,6 +5,8 @@
 * background color: alter window background color (R,G,B sliders. Alpha slider currently non-functional
 * gridsize: alter step size of live depth mesh. value of 1 shows mesh at default size, greater values increase steps between points (making mesh more coarse)
 * blobsize: set rendered dot size when drawing point cloud
+* playbackFPS: playback speed of recorded meshes
+* recording step: standard mesh is 640x480, this scales down the recording mesh size. included into EXIF metadata
 
 ## keyboard ##
 * g: show or hide GUI and help text
