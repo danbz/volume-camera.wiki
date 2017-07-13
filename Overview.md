@@ -6,4 +6,12 @@ designed around a vision on a volumetric stills camera/apparatus for street phot
 
 see more at http://buzzo.com/building-a-volumetric-camera/
 
+
+dependencies
+
+ofxXmlSettings
+ofxKinect
+ofxImGui
+
+
 Dan Buzzo 2017
