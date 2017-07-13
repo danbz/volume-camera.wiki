@@ -9,9 +9,9 @@ see more at http://buzzo.com/building-a-volumetric-camera/
 
 dependencies
 
-ofxXmlSettings
-ofxKinect
-ofxImGui
+* ofxXmlSettings
+* ofxKinect
+* ofxImGui
 
 
 Dan Buzzo 2017
