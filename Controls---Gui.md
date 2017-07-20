@@ -23,3 +23,4 @@
 * r: begin recording mesh (into new folder in 'data' folder, folder name is timestamped)
 * s: stop recording mesh
 * up / down: tilt kinect sensor mount
+* press c to close the connection to kinect device and o to open it again
