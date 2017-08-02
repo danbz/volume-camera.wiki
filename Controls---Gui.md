@@ -10,6 +10,7 @@
 
 ## keyboard ##
 * g: show or hide GUI and help text
+* f: toggle full screen display
 * 1: render mesh as point cloud
 * 2: render mesh as triangle surfaces
 * 3: render mesh as simple wireframe
@@ -20,7 +21,7 @@
 * spacebar: toggle pause/playback of recorded mesh
 * < > step backward and forward through recorded mesh when paused
 * p: toggle between mesh view and 3 camera view (Depth greyscale, RGB and depth with CV edge detection)
-* r: begin recording mesh (into new folder in 'data' folder, folder name is timestamped)
+* r: begin recording mesh as sequence or single frame(into new folder in 'data' folder, folder name is timestamped)
 * s: stop recording mesh
 * up / down: tilt kinect sensor mount
 * press c to close the connection to kinect device and o to open it again
