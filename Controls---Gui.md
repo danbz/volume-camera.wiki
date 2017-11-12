@@ -12,7 +12,7 @@
 * g: show or hide GUI and help text
 * f: toggle full screen display
 * k: roll through render options  of painted and unpainted
-:render mesh as point cloud: render mesh as triangle surfaces: render mesh as simple wireframe
+: point cloud: triangle surfaces: simple wireframe
 * w: toggle painting mesh or hsl depth cued
 * n: toggle calculation of mesh surface normals
 * i: toggle illumination of mesh from world light
