@@ -11,10 +11,9 @@
 ## keyboard ##
 * g: show or hide GUI and help text
 * f: toggle full screen display
-* 1: render mesh as point cloud
-* 2: render mesh as triangle surfaces
-* 3: render mesh as simple wireframe
-* a: toggle painting mesh with RGB camera image
+* k: roll through render options  of painted and unpainted
+:render mesh as point cloud: render mesh as triangle surfaces: render mesh as simple wireframe
+* w: toggle painting mesh or hsl depth cued
 * n: toggle calculation of mesh surface normals
 * i: toggle illumination of mesh from world light
 * l: launch file dialog, load folder of recorded mesh frames or stop playback of recorded mesh
@@ -23,5 +22,5 @@
 * p: toggle between mesh view and 3 camera view (Depth greyscale, RGB and depth with CV edge detection)
 * r: begin recording mesh as sequence or single frame(into new folder in 'data' folder, folder name is timestamped)
 * s: stop recording mesh
-* up / down: tilt kinect sensor mount
+* up / down: dolly in or dolly out on 3d model
 * press c to close the connection to kinect device and o to open it again
