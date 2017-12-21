@@ -11,7 +11,8 @@
 ## keyboard ##
 * g: show or hide GUI and help text
 * f: toggle full screen display
-* k: roll through render options  of painted and unpainted
+* e: export current mesh to .ply file with dialog
+* k: roll through render options of painted and unpainted
 : point cloud: triangle surfaces: simple wireframe
 * w: toggle painting mesh or hsl depth cued
 * n: toggle calculation of mesh surface normals
